@@ -1,0 +1,35 @@
+[
+  {
+    "UserID": 1,
+    "Nome": "Diego",
+    "Conta": "12.345-6",
+    "Cartao": "xxxx xxxx xxxx 1234",
+    "news": [
+      {
+        "description": "Diego, faça seu dinheiro trabalhar! Invista e construa seu futuro com liberdade financeira. Comece hoje!"
+      }
+    ]
+  },
+  {
+    "UserID": 2,
+    "Nome": "Regina",
+    "Conta": "23.456-7",
+    "Cartao": "xxxx xxxx xxxx 2345",
+    "news": [
+      {
+        "description": "Regina, invista no seu futuro! Faça seu dinheiro trabalhar por você e crescer. (69 caracteres)"
+      }
+    ]
+  },
+  {
+    "UserID": 3,
+    "Nome": "Aline",
+    "Conta": "34.567-8",
+    "Cartao": "xxxx xxxx xxxx 3456",
+    "news": [
+      {
+        "description": "Aqui estão algumas opções, Aline:\n\n1.  Aline, invista! Faça seu dinheiro trabalhar por você e construa o futuro que você sonha. (93 caracteres)\n2.  Aline, seus sonhos merecem um plano! Invista hoje e construa o futuro que você deseja. (89 caracteres)\n3.  Aline, invista agora! Seu dinheiro pode crescer e realizar seus objetivos. Conte conosco! (88 caracteres)"
+      }
+    ]
+  }
+]
